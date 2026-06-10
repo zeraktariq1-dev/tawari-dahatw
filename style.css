@@ -1,0 +1,16 @@
+.contract-container { position: relative; width: 800px; margin: auto; }
+.contract-img { width: 100%; }
+
+.input-box {
+    position: absolute;
+    background: transparent;
+    border: none;
+    border-bottom: 1px dashed #000;
+    width: 150px;
+    font-size: 14px;
+    padding: 2px;
+}
+
+@media print {
+    .no-print { display: none; }
+}
